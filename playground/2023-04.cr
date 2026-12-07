@@ -1,4 +1,4 @@
-File.open("#{__DIR__}/input.txt") do |file|
+File.open("input/2023-04.txt") do |file|
   scores = Array(Int32).new
 
   file.each_line do |current_line|

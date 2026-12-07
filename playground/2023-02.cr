@@ -52,7 +52,7 @@ CUBES = {
   "blue"  => 14,
 }
 
-File.open("#{__DIR__}/input.txt") do |file|
+File.open("input/2023-02.txt") do |file|
   games = Array(Int32).new
   powers = Array(Int32).new
 

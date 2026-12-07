@@ -47,7 +47,7 @@ def symbol?(char : Char) : Bool
   char != '.' && !char.number?
 end
 
-File.open("#{__DIR__}/input.txt") do |file|
+File.open("input/2023-03.txt") do |file|
   nums = Array(Int32).new
 
   previous_line = ""

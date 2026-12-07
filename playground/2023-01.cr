@@ -31,6 +31,6 @@ STR_TO_NUM = {
   "nine"  => 9,
 }
 
-File.open("#{__DIR__}/input.txt") do |file|
+File.open "input/2023-01.txt" do |file|
   puts calibration_sum_from file
 end

@@ -1,4 +1,4 @@
-File.open __DIR__ + "/input.txt", do |file|
+File.open "input/2024-01.txt", do |file|
     list0 = Array(Int32).new
     list1 = Array(Int32).new
     file.each_line do |line|

@@ -20,7 +20,7 @@ def safe?(parts : Array(Int), tolerate : Bool) : Bool
     !is_unsafe
 end
 
-File.open __DIR__ + "/input.txt", do |file|
+File.open "input/2024-02.txt", do |file|
     safe_count = 0
     file.each_line do |line|
         parts = line.split(" ").map(&.to_i)

@@ -1,4 +1,4 @@
-input = Path[__DIR__].join("input.txt")
+input = "input/2023-06.txt"
 lines = File.read_lines(input).map do |line|
   line.partition(':')[2].split.map(&.to_i)
 end
